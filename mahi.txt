@@ -1,0 +1,4 @@
+Name: Mahi Gupta
+Enrollment Number: BTAD25O1036
+
+Today I learned how to create branches, push changes to GitHub, and create and merge Pull Requests.
